@@ -102,6 +102,42 @@
 			#main .post.featured.calc .date { display: block; text-align: left; }
 			.calc-img .try { position: absolute; top: 1rem; left: 1rem; background: #F0532D; color: #fff; font-size: 0.8rem; font-weight: 900; letter-spacing: 0.15em; padding: 0.3rem 0.7rem; }
 			@media screen and (max-width: 980px) { .calc-grid { grid-template-columns: 1fr; gap: 1.5rem; } .calc-img { order: -1; } }
+					/* ===== Estilo limpio (dic 2026) ===== */
+			#nav { background: #f3f4f5; color: #212931; }
+			#nav ul.links li a { color: #212931 !important; font-weight: 700; letter-spacing: 0.12em; }
+			#nav ul.links li a:hover { background: rgba(33,41,49,0.06); color: #212931 !important; }
+			#nav ul.links li.active { background: #212931; }
+			#nav ul.links li.active a { color: #fff !important; }
+			#nav ul.links li + li { border-left: 1px solid #e3e5e7; }
+			#nav ul.links.lang { margin-left: auto; }
+			#nav ul.links.lang li.active { background: transparent; }
+			#nav ul.links.lang li.active a { color: #212931 !important; text-decoration: underline; text-underline-offset: 6px; }
+
+			#main .post header, #main .post header.major, #main .posts article { text-align: left; }
+			#main .post .date, #main .posts .date {
+				display: block; text-align: left; margin: 0 0 0.4rem; padding: 0; border: 0;
+				font-family: "Source Sans Pro", Helvetica, sans-serif; font-style: normal; font-weight: 900;
+				font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: #7f888f;
+			}
+			#main .post .date:before, #main .post .date:after { display: none; }
+			#main .posts article h2 { font-size: 1.3rem; line-height: 1.2; letter-spacing: 0.04em; margin: 0 0 1.25rem; }
+			#main .posts article h2 a { border-bottom: 0; }
+			#main .posts article .image { margin-bottom: 1.25rem; }
+			#main .post p, #main .posts article p { text-align: left; }
+			#main .actions, #main .actions.special { justify-content: flex-start; }
+
+			#main .tags { margin: 0 0 0.75rem !important; padding: 0 !important; }
+			#main .tag, #main .post.featured .tag {
+				background: none; border-radius: 0; padding: 0; margin: 0 !important;
+				font-family: "Source Sans Pro", Helvetica, sans-serif; font-size: 0.8rem; letter-spacing: 0.04em; color: #7f888f;
+			}
+			#main .tag:not(:last-child):after { content: "\00b7"; margin: 0 0.45em; }
+			@media screen and (min-width: 981px) { #nav { display: flex !important; } }
+			#nav ul.links { flex: none; }
+			#main .tags { display: flex; flex-wrap: wrap; }
+			.calc-kick { font-family: "Source Sans Pro", Helvetica, sans-serif; }
+			#main .post h2, #main .posts article h2 { font-weight: 900; letter-spacing: 0.02em; }
+			#main .post p, #main .posts article p { line-height: 1.75; }
 		</style>
 	</head>
 	<body class="is-preload">
@@ -130,12 +166,12 @@
 						<ul class="links">
 							<li class="active"><a href="index.html">Portfolio Page</a></li>
 							<li><a href="resume.pdf">RESUME</a></li>
+							<li><a href="https://www.linkedin.com/in/agathadelolmo/" target="_blank">LinkedIn</a></li>
+							<li><a href="https://github.com/agathadelolmo/agathadelolmo" target="_blank">GitHub</a></li>
 						</ul>
-						<ul class="icons">
-							<li><a href="https://www.linkedin.com/in/agathadelolmo/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-							<li><a href="https://github.com/agathadelolmo/agathadelolmo" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-							<li><a href="spanish.html" class="🇪🇸"><span class="label"><img src="images/esp.png" alt="" width="40"/></span></a></li>
-							<li><a href="index.html" class="🇬🇧"><span class="label"><img src="images/ing.png" alt="" width="40"/></span></a></li>
+						<ul class="links lang">
+							<li><a href="spanish.html" lang="es">ES</a></li>
+							<li class="active"><a href="index.html" lang="en">EN</a></li>
 						</ul>
 					</nav>
 
