@@ -12,7 +12,7 @@
 			cursor: default; /* Cambia el cursor a predeterminado para indicar que no es interactivo */
 			text-decoration: none; /* Elimina cualquier decoración de enlace */
 			}
-		</style> license (html5up.net/license)
+</style> license (html5up.net/license)
 -->
 <html>
 	<head>
@@ -95,6 +95,23 @@
 			}
 
 
+					/* Calculadora destacada */
+			#main .post.featured.calc { text-align: left; }
+			.calc-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 3rem; align-items: center; }
+			.calc-kick { display: inline-block; background: #1F3D34; color: #fff !important; font-size: 0.75rem; font-weight: 900; letter-spacing: 0.15em; text-transform: uppercase; padding: 0.35rem 0.8rem; margin-bottom: 1rem; }
+			#main .post.featured.calc header.major { text-align: left; margin-bottom: 0; }
+			#main .post.featured.calc h2 { margin-bottom: 1rem; }
+			#main .post.featured.calc h2 a { font-size: 0.6em !important; line-height: 1.1em !important; }
+			#main .post.featured.calc .actions { justify-content: flex-start; margin-top: 1.5rem !important; }
+			#main .post.featured.calc .button.primary { background-color: #1F3D34; box-shadow: none; color: #fff !important; }
+			#main .post.featured.calc .button.primary:hover { background-color: #2B4F44; }
+			.calc-img { position: relative; display: block; border: 0; }
+			.calc-img { width: 100%; justify-self: stretch; }
+			.calc-img img { width: 100% !important; max-width: none !important; display: block; }
+			#main .post.featured.calc .date { display: block; text-align: left; }
+			.calc-img .try { position: absolute; top: 1rem; left: 1rem; background: #F0532D; color: #fff; font-size: 0.8rem; font-weight: 900; letter-spacing: 0.15em; padding: 0.3rem 0.7rem; }
+			@media screen and (max-width: 980px) { .calc-grid { grid-template-columns: 1fr; gap: 1.5rem; } .calc-img { order: -1; } }
+		
 		</style>
 		
 	</head>
@@ -136,21 +153,49 @@
 				<!-- Main -->
 				<div id="main">
 					<!-- Featured Post -->
-						<article class="post featured">
-							<header class="major">
-								<span style="font-size: 30px; text-decoration-style: wavy; font-weight: bold;">Trabajo Fin de Grado</span><hr style="margin: 4px 0;">
-								<p style="margin-top: 4px;"><span class="date">11 de Septiembre, 2026</span></p>
-								<h2><a href="proyectos/TFG_doc.pdf">Desigualdad inflacionaria en España (2006-2025)</h2>
-								<p>Este trabajo estudia la desigualdad inflacionaria entre hogares españoles según su estructura de gasto, utilizando la Encuesta de Presupuestos Familiares y el Índice de Precios al Consumidor a nivel de Clasificación del Consumo Individual por Finalidad detallado, desde 2006 hasta 2025. 📈</p>
-								</header>
-							<a href="proyectos/TFG_doc.pdf" class="image main"><img src="images/inflacion.jpg" alt="" /></a>
-							<ul class="actions special">
-								<li><a href="proyectos/TFG_doc.pdf" class="button large">Leer Más</a></li>
-							</ul>
+						<article class="post featured calc">
+							<div class="calc-grid">
+								<div>
+									<span class="calc-kick">Herramienta interactiva</span>
+									<header class="major">
+										<p style="margin: 0 0 0.5rem;"><span class="date">Diciembre 2026</span></p>
+										<h2><a href="https://agathadelolmo.github.io/inflation_calculator/?lang=es">¿Por qué no todos sufrimos la misma inflación?</a></h2>
+									</header>
+									<div class="tags">
+										<span class="tag">JavaScript</span>
+										<span class="tag">Visualización de datos</span>
+										<span class="tag">Encuesta de Presupuestos Familiares</span>
+									</div>
+									<p>Una calculadora construida a partir de mi TFG. Indica tu hogar y tu gasto mensual, o ajusta tu propia cesta, y obtén <strong>tu</strong> inflación de cada año desde 2007, comparada con la media de España. Disponible en español e inglés.</p>
+									<ul class="actions">
+										<li><a href="https://agathadelolmo.github.io/inflation_calculator/?lang=es" class="button large primary">Calcula la tuya &rarr;</a></li>
+										<li><a href="proyectos/TFG_doc.pdf" class="button large">Leer el TFG</a></li>
+									</ul>
+								</div>
+								<a href="https://agathadelolmo.github.io/inflation_calculator/?lang=es" class="calc-img"><span class="try">PRUÉBALA</span><img src="images/calculadora_es.jpg" alt="Ticket de tu cesta: un carrito de la compra coloreado según la inflación de cada producto" /></a>
+							</div>
 						</article>
 						
 						<!-- Posts -->
 							<section class="posts">
+								<article>
+									<header>
+										<span class="date">11 de septiembre, 2026</span>
+										<h2><a href="proyectos/TFG_doc.pdf">Desigualdad inflacionaria en España (2006-2025)</a></h2>
+									</header>
+									<a href="proyectos/TFG_doc.pdf" class="image fit"><img src="images/inflacion.jpg" alt="" /></a>
+									<div class="tags">
+										<span class="tag">Trabajo Fin de Grado</span>
+										<span class="tag">RStudio</span>
+										<span class="tag">Simulación contrafactual</span>
+									</div>
+									<p>Este trabajo estudia la desigualdad inflacionaria entre hogares españoles según su estructura de gasto, utilizando la Encuesta de Presupuestos Familiares y el Índice de Precios al Consumidor a nivel COICOP detallado, desde 2006 hasta 2025.</p>
+									<ul class="actions special">
+										<li><a href="proyectos/TFG_doc.pdf" class="button">Leer Más</a></li>
+										<li><a href="https://agathadelolmo.github.io/inflation_calculator/?lang=es" class="button">Prueba la calculadora</a></li>
+									</ul>
+								</article>
+
 								<article>
 									<header>
 										<span class="date">22 de Enero, 2026</span>

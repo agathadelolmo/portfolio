@@ -85,6 +85,23 @@
 			}
 
 
+		
+			/* Calculadora destacada */
+			#main .post.featured.calc { text-align: left; }
+			.calc-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 3rem; align-items: center; }
+			.calc-kick { display: inline-block; background: #1F3D34; color: #fff !important; font-size: 0.75rem; font-weight: 900; letter-spacing: 0.15em; text-transform: uppercase; padding: 0.35rem 0.8rem; margin-bottom: 1rem; }
+			#main .post.featured.calc header.major { text-align: left; margin-bottom: 0; }
+			#main .post.featured.calc h2 { margin-bottom: 1rem; }
+			#main .post.featured.calc h2 a { font-size: 0.6em !important; line-height: 1.1em !important; }
+			#main .post.featured.calc .actions { justify-content: flex-start; margin-top: 1.5rem !important; }
+			#main .post.featured.calc .button.primary { background-color: #1F3D34; box-shadow: none; color: #fff !important; }
+			#main .post.featured.calc .button.primary:hover { background-color: #2B4F44; }
+			.calc-img { position: relative; display: block; border: 0; }
+			.calc-img { width: 100%; justify-self: stretch; }
+			.calc-img img { width: 100% !important; max-width: none !important; display: block; }
+			#main .post.featured.calc .date { display: block; text-align: left; }
+			.calc-img .try { position: absolute; top: 1rem; left: 1rem; background: #F0532D; color: #fff; font-size: 0.8rem; font-weight: 900; letter-spacing: 0.15em; padding: 0.3rem 0.7rem; }
+			@media screen and (max-width: 980px) { .calc-grid { grid-template-columns: 1fr; gap: 1.5rem; } .calc-img { order: -1; } }
 		</style>
 	</head>
 	<body class="is-preload">
@@ -125,21 +142,49 @@
 				<!-- Main -->
 				<div id="main">
 					<!-- Featured Post -->
-						<article class="post featured">
-							<header class="major">
-								<span style="font-size: 30px; text-decoration-style: wavy; font-weight: bold;">Bachelor's thesis</span><hr style="margin: 4px 0;">
-								<p style="margin-top: 4px;"><span class="date">September 11, 2026</span></p>
-								<h2><a href="projects/tfg_eng.pdf">Inflationary inequality in Spain (2006-2025) </h2>
-								<p>This paper studies inflationary inequality among Spanish households according to their expenditure structure, using the Household Budget Survey and the Consumer Price Index at the level of Classification of Individual Consumption by Purpose detailed, from 2006 to 2025.</p>
-								</header>
-							<a href="projects/tfg_eng.pdf" class="image main"><img src="images/inflacion.jpg" alt="" /></a>
-							<ul class="actions special">
-								<li><a href="projects/tfg_eng.pdf" class="button large">Leer Más</a></li>
-							</ul>
+						<article class="post featured calc">
+							<div class="calc-grid">
+								<div>
+									<span class="calc-kick">Interactive tool</span>
+									<header class="major">
+										<p style="margin: 0 0 0.5rem;"><span class="date">December 2026</span></p>
+										<h2><a href="https://agathadelolmo.github.io/inflation_calculator/?lang=en">Why don't we all face the same inflation?</a></h2>
+									</header>
+									<div class="tags">
+										<span class="tag">JavaScript</span>
+										<span class="tag">Data Visualisation</span>
+										<span class="tag">Household Budget Survey</span>
+									</div>
+									<p>A calculator built from my bachelor's thesis. Enter your household and monthly spending, or set your own basket, and get <strong>your</strong> inflation for every year since 2007, compared with the Spain average. Available in English and Spanish.</p>
+									<ul class="actions">
+										<li><a href="https://agathadelolmo.github.io/inflation_calculator/?lang=en" class="button large primary">Calculate yours &rarr;</a></li>
+										<li><a href="projects/tfg_eng.pdf" class="button large">Read the thesis</a></li>
+									</ul>
+								</div>
+								<a href="https://agathadelolmo.github.io/inflation_calculator/?lang=en" class="calc-img"><span class="try">TRY IT</span><img src="images/calculadora_en.jpg" alt="Your basket receipt: a shopping cart coloured by the inflation of each product" /></a>
+							</div>
 						</article>
 
 						<!-- Posts -->
 							<section class="posts">
+								<article>
+									<header>
+										<span class="date">September 11, 2026</span>
+										<h2><a href="projects/tfg_eng.pdf">Inflationary inequality in Spain (2006-2025)</a></h2>
+									</header>
+									<a href="projects/tfg_eng.pdf" class="image fit"><img src="images/inflacion.jpg" alt="" /></a>
+									<div class="tags">
+										<span class="tag">Bachelor's thesis</span>
+										<span class="tag">RStudio</span>
+										<span class="tag">Counterfactual simulation</span>
+									</div>
+									<p>This paper studies inflationary inequality among Spanish households according to their expenditure structure, using the Household Budget Survey and the Consumer Price Index at the detailed COICOP level, from 2006 to 2025.</p>
+									<ul class="actions special">
+										<li><a href="projects/tfg_eng.pdf" class="button">Read More</a></li>
+										<li><a href="https://agathadelolmo.github.io/inflation_calculator/?lang=en" class="button">Try the calculator</a></li>
+									</ul>
+								</article>
+
 								<article>
 									<header>
 										<span class="date">January 22, 2026</span>
